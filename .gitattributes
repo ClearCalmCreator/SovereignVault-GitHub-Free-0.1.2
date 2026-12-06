@@ -1,0 +1,19 @@
+# 改行コードの自動正規化
+* text=auto
+
+*.md    text eol=lf
+*.txt   text eol=lf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# バイナリ(変換しない)
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.exe   binary
+*.msi   binary
+*.zip   binary
+*.db    binary

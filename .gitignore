@@ -1,0 +1,50 @@
+# ==========================================================
+# セーフティネット用 .gitignore
+# 方針: ソースコード・機密情報は本リポジトリに一切含めない
+# ==========================================================
+
+# --- 機密・個人情報(絶対にコミットしない) ---
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pptx
+*.pdf
+*.csv
+.env
+.env.*
+*.local
+APIkey*
+APIkey-Information/
+*Password*
+*password*
+*pw_*
+*pw.*
+prompt.docx
+~$*
+
+# --- ソースコード(本リポジトリには含めない) ---
+src/
+src-tauri/
+configs/
+node_modules/
+dist/
+dist-ssr/
+_artifacts/
+_src_snapshots/
+_sensitive_quarantine/
+
+# --- OS / エディタ ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- ログ・一時ファイル ---
+*.log
+*.tmp
+*.bak
+*.bak_*
+_backup_*
+npm-debug.log*
